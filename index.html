@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexora Career Bridge Solutions | Entry-level career programs in Pune</title>
+  <meta name="description" content="Four-month, entry-level career programs for freshers in Business Analysis, Data Analytics, Cyber Security, Python with AI, and HR. JM Road, Pune.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="canonical" href="https://nexoracbpune.com/">
+  <link rel="icon" type="image/png" href="images/logo-mark.png">
+  <!-- Animated hero styles (kept inside this page) -->
+  <style>
+/* ---------- Animated home hero ---------- */
+.hero--motion { min-height: min(92vh, 860px); display: flex; align-items: center; isolation: isolate; }
+.hero--motion::after { z-index: 0; opacity: .5; }
+.hero--motion .hero__grid { width: min(1140px, 100% - 48px); }
+.hero__media { position: absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
+.hero__canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.hero__video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .55; }
+.hero.has-video .hero__canvas { opacity: .7; }
+.hero.has-video .hero__media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(12,26,51,.92) 0%, rgba(12,26,51,.6) 55%, rgba(12,26,51,.75) 100%); }
+.hero__glow { position: absolute; border-radius: 50%; filter: blur(60px); opacity: .55; }
+.hero__glow--a { width: 520px; height: 520px; right: -120px; top: -160px; background: radial-gradient(circle, rgba(255,128,4,.45), transparent 65%); animation: glowA 14s ease-in-out infinite alternate; }
+.hero__glow--b { width: 620px; height: 620px; left: -200px; bottom: -260px; background: radial-gradient(circle, rgba(2,132,218,.55), transparent 65%); animation: glowB 18s ease-in-out infinite alternate; }
+@keyframes glowA { to { transform: translate(-160px, 120px) scale(1.15); } }
+@keyframes glowB { to { transform: translate(180px, -80px) scale(1.1); } }
+
+.hero__chips { position: absolute; inset: 0; }
+.hero__chip {
+  position: absolute; transform: translate(-50%, -50%);
+  padding: 6px 12px; border-radius: 999px; white-space: nowrap;
+  font: 600 .74rem/1 var(--sans); letter-spacing: .02em; color: rgba(214, 232, 250, .75);
+  background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.12);
+  backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px);
+  animation: chipFloat 11s ease-in-out infinite;
+  opacity: .0;
+}
+.hero.is-in .hero__chip { opacity: .7; transition: opacity 1.2s ease 1s; }
+@keyframes chipFloat {
+  0%, 100% { transform: translate(-50%, -50%); }
+  33% { transform: translate(calc(-50% + 10px), calc(-50% - 14px)); }
+  66% { transform: translate(calc(-50% - 8px), calc(-50% + 8px)); }
+}
+
+.hero__rotator { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; margin: -6px 0 18px; font: 700 clamp(1.1rem, 2vw, 1.45rem)/1.3 var(--serif); color: var(--white); min-height: 1.9em; }
+.hero__rotator-label { color: var(--on-navy-soft); font-weight: 600; }
+.hero__role { color: #6cc0f5; display: inline-flex; align-items: baseline; }
+.hero__caret { display: inline-block; width: 3px; height: 1.05em; margin-left: 3px; background: var(--gold); transform: translateY(.15em); animation: caret 1s steps(1) infinite; }
+@keyframes caret { 50% { opacity: 0; } }
+
+.hero__scroll { position: absolute; left: 50%; bottom: 22px; z-index: 2; width: 26px; height: 42px; margin-left: -13px; border: 2px solid rgba(255,255,255,.35); border-radius: 14px; }
+.hero__scroll span { position: absolute; left: 50%; top: 8px; width: 4px; height: 8px; margin-left: -2px; border-radius: 2px; background: var(--gold); animation: scrollDot 1.8s ease-in-out infinite; }
+@keyframes scrollDot { 0% { transform: translateY(0); opacity: 1; } 80% { transform: translateY(14px); opacity: 0; } 100% { opacity: 0; } }
+
+/* Entrance */
+.hero--motion .anim { opacity: 0; transform: translateY(22px); transition: opacity .8s ease, transform .8s cubic-bezier(.2,.8,.2,1); transition-delay: calc(var(--d) * 110ms + 150ms); }
+.hero--motion .anim--right { transform: translateX(30px); }
+.hero--motion.is-in .anim { opacity: 1; transform: none; }
+.hero h1 em { background: linear-gradient(90deg, var(--gold), #ffb15e, var(--gold)); background-size: 200% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: shine 5s linear infinite; }
+@keyframes shine { to { background-position: -200% 0; } }
+
+@media (max-width: 960px) {
+  .hero--motion { min-height: 0; }
+  .hero__chips { display: none; }
+  .hero__scroll { display: none; }
+}
+  </style>
+</head>
+<body data-page="home">
+
+  <header data-site-header id="top"></header>
+
+  <main>
+    <!-- HERO (animated). To use a real video later, add it in the admin panel (Contact and site settings). -->
+    <section class="hero hero--motion">
+      <div class="hero__media" aria-hidden="true">
+        <canvas class="hero__canvas"></canvas>
+        <div class="hero__glow hero__glow--a"></div>
+        <div class="hero__glow hero__glow--b"></div>
+        <div class="hero__chips"></div>
+      </div>
+      <div class="container hero__grid">
+        <div class="hero__inner">
+          <p class="eyebrow eyebrow--light anim" style="--d:0">Entry-level career programs · JM Road, Pune</p>
+          <h1 class="anim" style="--d:1">From fresher to <em>job-ready</em> in four months.</h1>
+          <p class="hero__rotator anim" style="--d:2" aria-live="off">
+            <span class="hero__rotator-label">Become a</span>
+            <span class="hero__role"><span class="hero__role-text">Data Analyst</span><span class="hero__caret"></span></span>
+          </p>
+          <p class="hero__lead anim" style="--d:3">
+            Practical, phase-by-phase programs that take you from the basics to real projects,
+            a capstone for your portfolio, and focused interview preparation.
+          </p>
+          <div class="hero__actions anim" style="--d:4">
+            <a href="#courses" class="btn btn--gold">Explore courses</a>
+            <a href="#enquire" class="btn btn--ghost-light">Enquire now</a>
+          </div>
+          <ul class="hero__facts anim" style="--d:5">
+            <li><strong data-count="5">5</strong><span>career tracks</span></li>
+            <li><strong data-count="17">17</strong><span>weeks per program</span></li>
+            <li><strong data-count="4">4</strong><span>phases, basics to interviews</span></li>
+          </ul>
+        </div>
+        <div class="hero__form anim anim--right" style="--d:2" id="enquire" data-enquiry-form data-title="Get course details and batch dates"></div>
+      </div>
+      <a href="#courses" class="hero__scroll" aria-label="Scroll to courses"><span></span></a>
+    </section>
+
+    <!-- TOOLS RIBBON: scrolling list of tools taught (filled in by script.js from the course list) -->
+    <section class="ribbon" aria-label="Tools you will learn">
+      <p class="ribbon__label">Tools you will learn across our courses</p>
+      <div class="ribbon__mask"><div class="ribbon__track" data-ribbon></div></div>
+    </section>
+
+    <!-- COURSES -->
+    <section class="section" id="courses">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Courses</p>
+          <h2>Choose your track</h2>
+          <p class="muted">Every program is built for freshers and runs for 4 months (17 weeks). <a href="courses.html" class="text-link">Compare all courses</a></p>
+        </div>
+
+        <div class="filters" role="tablist" aria-label="Filter courses">
+          <button class="chip is-active" data-filter="all">All</button>
+          <button class="chip" data-filter="tech">Tech</button>
+          <button class="chip" data-filter="business">Business</button>
+        </div>
+
+        <div class="courses" id="course-grid">
+          <!-- Course cards are added by script.js from the courses in the admin panel -->
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY NEXORA. The points are edited in the admin panel ("Why Nexora"). -->
+    <section class="section why" id="why">
+      <div class="container why__grid">
+        <div class="why__intro">
+          <p class="eyebrow">Why Nexora</p>
+          <h2>Learn from people who have <em>done the job.</em></h2>
+          <p class="muted">Our courses are taught by industry-focused, experienced trainers and built around practical work, so you finish ready for your first role.</p>
+          <div class="trainer-card">
+            <div class="trainer-card__badges"><span>Industry-focused</span><span>Experienced</span><span>Hands-on</span></div>
+            <h3>Trainers from the industry, not just the classroom</h3>
+            <p>They bring real project work into every class and show you how tasks are done on the job.</p>
+            <p><span class="ph">[Add trainer highlights, for example years of experience or the kind of companies they have worked with]</span></p>
+            <a href="about.html#team">Meet our trainers →</a>
+          </div>
+        </div>
+        <ul class="why__cards" data-why></ul>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section class="section section--navy" id="journey">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow eyebrow--light">How it works</p>
+          <h2>Four phases. One clear path.</h2>
+          <p class="muted">Each phase builds on the one before it.</p>
+        </div>
+        <ol class="journey">
+          <li class="journey__step reveal">
+            <span class="journey__weeks">Weeks 1–5</span>
+            <h3>Basics</h3>
+            <p>Build the foundation your role needs: the core concepts, tools and ways of working.</p>
+          </li>
+          <li class="journey__step reveal">
+            <span class="journey__weeks">Weeks 6–12</span>
+            <h3>Advanced</h3>
+            <p>Move from foundations to the day-to-day work of the role, including how AI tools fit in.</p>
+          </li>
+          <li class="journey__step reveal">
+            <span class="journey__weeks">Weeks 13–15</span>
+            <h3>Practical</h3>
+            <p>Lab exercises, module projects and a capstone. Each piece of work goes into your portfolio.</p>
+          </li>
+          <li class="journey__step reveal">
+            <span class="journey__weeks">Weeks 16–17</span>
+            <h3>Interview preparation</h3>
+            <p>Practise common technical interview questions and take mock interviews with feedback.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- OUTCOMES -->
+    <section class="section" id="outcomes">
+      <div class="container outcomes">
+        <div class="outcomes__intro">
+          <p class="eyebrow">What you leave with</p>
+          <h2>Proof of skill, not just a certificate.</h2>
+          <p class="muted">Employers hiring freshers want to see what you can do. Every program is designed around work you can show.</p>
+        </div>
+        <ul class="outcomes__list">
+          <li class="reveal">
+            <h3>A portfolio of real work</h3>
+            <p>Lab exercises and module projects, added to your portfolio as you go.</p>
+          </li>
+          <li class="reveal">
+            <h3>A capstone project</h3>
+            <p>One end-to-end case study that brings the whole course together, with a final presentation.</p>
+          </li>
+          <li class="reveal">
+            <h3>Interview practice</h3>
+            <p>Sample technical questions for your role, mock interviews and feedback after each one.</p>
+          </li>
+          <li class="reveal">
+            <h3>Industry tools</h3>
+            <p>Hands-on time with the tools used in the job, from Power BI and JIRA to Splunk and Django.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section--dark section--tight" id="contact">
+      <div class="container contact contact--slim">
+        <div class="contact__intro">
+          <p class="eyebrow eyebrow--light">Talk to us</p>
+          <h2>Not sure which track fits you?</h2>
+          <p>Message us on WhatsApp or email, or visit our centre. We will help you choose.</p>
+          <div class="contact__buttons">
+            <a class="btn btn--light" data-config-href="whatsappLink">WhatsApp us</a>
+            <a class="btn btn--ghost-light" data-config-href="emailLink">Email us</a>
+            <a class="btn btn--ghost-light" href="#enquire">Send an enquiry</a>
+          </div>
+        </div>
+        <ul class="contact__details">
+          <li><span>Visit</span><span data-config="address"></span></li>
+          <li><span>WhatsApp</span><a data-config="whatsappDisplay" data-config-href="whatsappLink"></a></li>
+          <li><span>Email</span><a data-config="email" data-config-href="emailLink"></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer data-site-footer></footer>
+
+
+  <!-- Enquiry form outline for Netlify Forms. Netlify reads this hidden copy to
+       know which fields to save; the visible forms are drawn by script.js. -->
+  <form name="enquiry" data-netlify="true" netlify-honeypot="bot-field" hidden>
+    <input name="name"><input name="phone"><input name="email"><input name="course">
+    <textarea name="message"></textarea><input name="request"><input name="consent"><input name="bot-field">
+  </form>
+
+  <script src="site-data.js"></script>
+  <script src="script.js"></script>
+  <!-- Animated hero script (kept inside this page) -->
+  <script>
+/* Nexora: animated home hero (motion graphics drawn in code).
+   To use a real video under the animation, set the hero video in the admin
+   panel (Contact and site settings), for example "media/hero.mp4". */
+
+(function () {
+  const hero = document.querySelector(".hero--motion");
+  if (!hero) return;
+
+  // If the device asks for less motion (for example Windows "Show animations"
+  // is off), the animation still plays, but slower and calmer.
+  const gentle = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const reduceMotion = false;
+  const SPEED = gentle ? 0.5 : 1;
+  const small = () => window.innerWidth < 720;
+  const media = hero.querySelector(".hero__media");
+  const canvas = hero.querySelector(".hero__canvas");
+  const ctx = canvas.getContext("2d");
+
+  /* ---------- Optional real video ---------- */
+  const cfg = typeof CONFIG !== "undefined" ? CONFIG : {};
+  if (cfg.heroVideo && !reduceMotion) {
+    const v = document.createElement("video");
+    Object.assign(v, { src: cfg.heroVideo, autoplay: true, muted: true, loop: true, playsInline: true });
+    if (cfg.heroVideoPoster) v.poster = cfg.heroVideoPoster;
+    v.className = "hero__video";
+    v.setAttribute("aria-hidden", "true");
+    media.prepend(v);
+    hero.classList.add("has-video");
+  }
+
+  /* ---------- Entrance animation ---------- */
+  requestAnimationFrame(() => hero.classList.add("is-in"));
+
+  /* ---------- Count-up numbers ---------- */
+  if (!reduceMotion) {
+    hero.querySelectorAll("[data-count]").forEach((el) => {
+      const end = +el.dataset.count, start = performance.now() + 600, dur = 1100;
+      el.textContent = "0";
+      const tick = (t) => {
+        const p = Math.min(Math.max((t - start) / dur, 0), 1);
+        el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3)));
+        if (p < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    });
+  }
+
+  /* ---------- Rotating job roles (from the course syllabi) ---------- */
+  const ROLES = [
+    ["a", "Junior Data Analyst"],
+    ["a", "SOC Analyst (L1)"],
+    ["a", "Junior Business Analyst"],
+    ["a", "Python Developer Trainee"],
+    ["an", "IT Recruiter"],
+    ["a", "Reporting Analyst"],
+    ["a", "Junior Backend Developer"],
+    ["an", "HR Executive Trainee"],
+    ["a", "Product Analyst Trainee"]
+  ];
+  const roleText = hero.querySelector(".hero__role-text");
+  const roleLabel = hero.querySelector(".hero__rotator-label");
+  if (roleText) {
+    if (reduceMotion) {
+      roleLabel.textContent = "Become a";
+      roleText.textContent = ROLES[0][1];
+    } else {
+      let i = 0, ch = 0, deleting = false;
+      const type = () => {
+        const [art, word] = ROLES[i];
+        roleLabel.textContent = "Become " + art;
+        if (!deleting) {
+          ch++;
+          roleText.textContent = word.slice(0, ch);
+          if (ch === word.length) { deleting = true; return setTimeout(type, 1700); }
+          return setTimeout(type, 55);
+        }
+        ch--;
+        roleText.textContent = word.slice(0, ch);
+        if (ch === 0) { deleting = false; i = (i + 1) % ROLES.length; return setTimeout(type, 250); }
+        setTimeout(type, 28);
+      };
+      roleText.textContent = "";
+      setTimeout(type, 900);
+    }
+  }
+
+  /* ---------- Floating tool chips (desktop only) ---------- */
+  const chipsBox = hero.querySelector(".hero__chips");
+  const CHIPS = ["Power BI", "SQL", "Python", "JIRA", "Splunk", "Django", "BPMN", "Wireshark", "Tableau", "LLM APIs"];
+  // Positions (left %, top %) kept clear of the headline and the form.
+  const SPOTS = [[5, 11], [27, 8], [46, 13], [66, 7], [95, 16], [96, 44], [96, 76], [52, 95], [28, 97], [4, 94]];
+  if (chipsBox && !reduceMotion) {
+    CHIPS.forEach((t, k) => {
+      const c = document.createElement("span");
+      c.className = "hero__chip";
+      c.textContent = t;
+      c.style.left = SPOTS[k][0] + "%";
+      c.style.top = SPOTS[k][1] + "%";
+      c.style.animationDelay = (k * -1.7) + "s";
+      c.style.animationDuration = (9 + (k % 5) * 2) + "s";
+      chipsBox.appendChild(c);
+    });
+  }
+
+  /* ---------- Canvas motion graphics ---------- */
+  const ORANGE = [255, 128, 4], BLUE = [2, 132, 218], SKY = [108, 192, 245];
+  const rgba = (c, a) => `rgba(${c[0]},${c[1]},${c[2]},${a})`;
+  let W = 0, H = 0, DPR = 1, nodes = [], arcs = [], lastSpawn = 0, t0 = performance.now();
+  let mouseX = 0, mouseY = 0, running = true;
+
+  function resize() {
+    const r = hero.getBoundingClientRect();
+    DPR = Math.min(window.devicePixelRatio || 1, small() ? 1 : 1.5);
+    W = r.width; H = r.height;
+    canvas.width = W * DPR; canvas.height = H * DPR;
+    canvas.style.width = W + "px"; canvas.style.height = H + "px";
+    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+    const n = small() ? 26 : 64;
+    nodes = Array.from({ length: n }, () => ({
+      x: Math.random() * W, y: Math.random() * H * 0.9,
+      vx: (Math.random() - 0.5) * 0.25 * SPEED, vy: (Math.random() - 0.5) * 0.25 * SPEED,
+      r: Math.random() * 1.6 + 0.6, z: Math.random() * 0.8 + 0.2
+    }));
+  }
+
+  // A "career path": curve from lower left rising to upper right, like the arrow in the logo.
+  function spawnArc(now) {
+    const sx = Math.random() * W * 0.35, sy = H * (0.75 + Math.random() * 0.25);
+    const ex = W * (0.55 + Math.random() * 0.45), ey = H * (0.05 + Math.random() * 0.35);
+    const cx = sx + (ex - sx) * (0.3 + Math.random() * 0.3), cy = Math.min(sy, ey) - H * (0.05 + Math.random() * 0.2);
+    arcs.push({ sx, sy, cx, cy, ex, ey, born: now, grow: (2200 + Math.random() * 800) / SPEED, hold: 900, fade: 1200, w: 1.2 + Math.random() * 1.6, blue: Math.random() < 0.3 });
+  }
+
+  const qpt = (a, t) => {
+    const u = 1 - t;
+    return [u * u * a.sx + 2 * u * t * a.cx + t * t * a.ex, u * u * a.sy + 2 * u * t * a.cy + t * t * a.ey];
+  };
+
+  function drawGrid(time) {
+    // Perspective floor moving towards the viewer.
+    const horizon = H * 0.62, vpX = W * 0.62 + mouseX * 20;
+    ctx.save();
+    ctx.lineWidth = 1;
+    const fade = ctx.createLinearGradient(0, horizon, 0, H);
+    fade.addColorStop(0, rgba(BLUE, 0));
+    fade.addColorStop(1, rgba(BLUE, 0.22));
+    ctx.strokeStyle = fade;
+    const shift = (time * SPEED / 2600) % 1;
+    for (let i = 0; i < 14; i++) {
+      const p = (i + shift) / 14;
+      const y = horizon + (H - horizon) * p * p;
+      ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke();
+    }
+    for (let i = -12; i <= 12; i++) {
+      ctx.beginPath(); ctx.moveTo(vpX, horizon); ctx.lineTo(vpX + i * W * 0.12, H); ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  function drawBridge(time) {
+    // A long dashed "bridge" arc across the scene, slowly flowing.
+    ctx.save();
+    ctx.setLineDash([2, 10]);
+    ctx.lineDashOffset = -time / 40;
+    ctx.lineWidth = 1.4;
+    ctx.strokeStyle = rgba(SKY, 0.28);
+    ctx.beginPath();
+    ctx.moveTo(-20, H * 0.86);
+    ctx.quadraticCurveTo(W * 0.5, H * 0.18 + mouseY * 14, W + 20, H * 0.5);
+    ctx.stroke();
+    ctx.restore();
+  }
+
+  function drawNodes() {
+    for (const n of nodes) {
+      n.x += n.vx; n.y += n.vy;
+      if (n.x < -20) n.x = W + 20; if (n.x > W + 20) n.x = -20;
+      if (n.y < -20) n.y = H + 20; if (n.y > H + 20) n.y = -20;
+    }
+    const maxD = small() ? 90 : 130;
+    ctx.lineWidth = 0.6;
+    for (let i = 0; i < nodes.length; i++) {
+      const a = nodes[i], ax = a.x + mouseX * 18 * a.z, ay = a.y + mouseY * 18 * a.z;
+      for (let j = i + 1; j < nodes.length; j++) {
+        const b = nodes[j], bx = b.x + mouseX * 18 * b.z, by = b.y + mouseY * 18 * b.z;
+        const d = Math.hypot(ax - bx, ay - by);
+        if (d < maxD) {
+          ctx.strokeStyle = rgba(SKY, (1 - d / maxD) * 0.18);
+          ctx.beginPath(); ctx.moveTo(ax, ay); ctx.lineTo(bx, by); ctx.stroke();
+        }
+      }
+      ctx.fillStyle = rgba(SKY, 0.35 + a.z * 0.4);
+      ctx.beginPath(); ctx.arc(ax, ay, a.r * a.z + 0.4, 0, Math.PI * 2); ctx.fill();
+    }
+  }
+
+  function drawArcs(now) {
+    arcs = arcs.filter((a) => now - a.born < a.grow + a.hold + a.fade);
+    for (const a of arcs) {
+      const age = now - a.born;
+      const p = Math.min(age / a.grow, 1);
+      const ease = 1 - Math.pow(1 - p, 3);
+      const alpha = age < a.grow + a.hold ? 1 : 1 - (age - a.grow - a.hold) / a.fade;
+      const col = a.blue ? BLUE : ORANGE;
+      // trail
+      ctx.save();
+      ctx.lineCap = "round";
+      ctx.lineWidth = a.w;
+      const steps = 48;
+      let prev = qpt(a, 0);
+      for (let s = 1; s <= steps * ease; s++) {
+        const pt = qpt(a, s / steps);
+        ctx.strokeStyle = rgba(col, alpha * (0.15 + 0.75 * (s / steps)));
+        ctx.beginPath(); ctx.moveTo(prev[0], prev[1]); ctx.lineTo(pt[0], pt[1]); ctx.stroke();
+        prev = pt;
+      }
+      // glowing head
+      const head = qpt(a, ease);
+      const g = ctx.createRadialGradient(head[0], head[1], 0, head[0], head[1], 14);
+      g.addColorStop(0, rgba(col, 0.9 * alpha));
+      g.addColorStop(1, rgba(col, 0));
+      ctx.fillStyle = g;
+      ctx.beginPath(); ctx.arc(head[0], head[1], 14, 0, Math.PI * 2); ctx.fill();
+      // arrowhead once the path arrives
+      if (p >= 1) {
+        const back = qpt(a, 0.97), ang = Math.atan2(head[1] - back[1], head[0] - back[0]), L = 10 + a.w * 2;
+        ctx.fillStyle = rgba(col, alpha);
+        ctx.beginPath();
+        ctx.moveTo(head[0] + Math.cos(ang) * 4, head[1] + Math.sin(ang) * 4);
+        ctx.lineTo(head[0] - Math.cos(ang - 0.45) * L, head[1] - Math.sin(ang - 0.45) * L);
+        ctx.lineTo(head[0] - Math.cos(ang + 0.45) * L, head[1] - Math.sin(ang + 0.45) * L);
+        ctx.closePath(); ctx.fill();
+      }
+      ctx.restore();
+    }
+  }
+
+  function frame(now) {
+    if (!running) return;
+    const time = now - t0;
+    ctx.clearRect(0, 0, W, H);
+    drawGrid(time);
+    drawBridge(time);
+    drawNodes();
+    if (now - lastSpawn > (small() ? 2200 : 1300) / SPEED && arcs.length < (gentle ? 3 : small() ? 2 : 5)) { spawnArc(now); lastSpawn = now; }
+    drawArcs(now);
+    requestAnimationFrame(frame);
+  }
+
+  resize();
+  window.addEventListener("resize", () => { clearTimeout(resize.t); resize.t = setTimeout(resize, 150); });
+
+  if (reduceMotion) {
+    // One still frame, no movement.
+    const now = performance.now();
+    drawGrid(0); drawBridge(0); drawNodes();
+    spawnArc(now - 2400); spawnArc(now - 2400); drawArcs(now);
+    return;
+  }
+
+  hero.addEventListener("pointermove", (e) => {
+    const r = hero.getBoundingClientRect();
+    mouseX = (e.clientX - r.left) / r.width - 0.5;
+    mouseY = (e.clientY - r.top) / r.height - 0.5;
+  });
+
+  // Pause when the hero is off screen or the tab is hidden.
+  const setRunning = (on) => {
+    if (on && !running) { running = true; requestAnimationFrame(frame); }
+    else if (!on) running = false;
+  };
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(([e]) => setRunning(e.isIntersecting && !document.hidden)).observe(hero);
+  }
+  document.addEventListener("visibilitychange", () => setRunning(!document.hidden));
+
+  spawnArc(performance.now());
+  requestAnimationFrame(frame);
+})();
+
+  </script>
+</body>
+</html>

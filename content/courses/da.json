@@ -1,0 +1,215 @@
+{
+  "id": "da",
+  "order": 2,
+  "name": "Data Analytics",
+  "category": "tech",
+  "tag": "Tech",
+  "summary": "Turn raw data into clear recommendations using Excel, SQL, Power BI, Python and Tableau.",
+  "duration": "4 months (17 weeks)",
+  "level": "Entry level, for freshers",
+  "nextBatch": "",
+  "brochure": "brochures/nexora-da-brochure.pdf",
+  "roles": [
+    "Data Analyst Trainee",
+    "Junior Data Analyst",
+    "MIS Executive",
+    "Reporting Analyst",
+    "Business Intelligence Trainee"
+  ],
+  "outcomes": [
+    "Clean, analyse and present data in Excel, including pivot tables and dashboards",
+    "Write SQL queries to answer business questions",
+    "Build interactive dashboards in Power BI",
+    "Analyse and visualise data with Python (pandas)",
+    "Apply basic statistics to explain what the data shows",
+    "Present findings clearly to a non-technical audience"
+  ],
+  "tools": [
+    "Microsoft Excel",
+    "Power Query",
+    "MySQL",
+    "Power BI Desktop",
+    "Python",
+    "Jupyter Notebook",
+    "pandas",
+    "Matplotlib / Seaborn",
+    "Tableau Public"
+  ],
+  "certification": "The Power BI module covers topics in Microsoft's entry-level Power BI data analyst certification. The exam is optional and not included in the fee.",
+  "phases": [
+    {
+      "title": "Basics",
+      "weeks": "Weeks 1–5",
+      "intro": "Builds the core analyst toolkit: working with data in Excel, understanding basic statistics and querying databases with SQL.",
+      "modules": [
+        {
+          "title": "Excel for Data Analysis",
+          "topics": [
+            "Formulas and functions (IF, SUMIFS, COUNTIFS, XLOOKUP)",
+            "Data cleaning: text, dates, duplicates",
+            "Pivot tables and pivot charts",
+            "Charts and conditional formatting",
+            "Power Query basics",
+            "Building an Excel dashboard"
+          ]
+        },
+        {
+          "title": "Statistics for Analysts",
+          "topics": [
+            "Mean, median, mode and spread",
+            "Distributions and outliers",
+            "Sampling basics",
+            "Correlation (and why it is not causation)",
+            "Introduction to hypothesis testing"
+          ]
+        },
+        {
+          "title": "SQL for Data Analysis",
+          "topics": [
+            "Databases and tables",
+            "SELECT, WHERE, ORDER BY",
+            "Joins",
+            "GROUP BY and aggregate functions",
+            "Subqueries and CTEs",
+            "Window functions basics"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Advanced",
+      "weeks": "Weeks 6–12",
+      "intro": "Moves from foundations to full analysis: building dashboards, analysing data with Python and presenting insights clearly.",
+      "modules": [
+        {
+          "title": "Power BI",
+          "topics": [
+            "Loading and shaping data with Power Query",
+            "Data modelling and relationships",
+            "DAX basics (measures and calculated columns)",
+            "Visuals, filters and drill-downs",
+            "Designing a clear dashboard",
+            "Publishing and sharing reports"
+          ]
+        },
+        {
+          "title": "Python for Data Analysis",
+          "topics": [
+            "Python basics for analysts",
+            "NumPy and pandas",
+            "Cleaning and transforming data",
+            "Charts with Matplotlib and Seaborn",
+            "Exploratory data analysis (EDA)"
+          ]
+        },
+        {
+          "title": "Tableau Basics",
+          "topics": [
+            "Connecting data",
+            "Building charts and a dashboard",
+            "Publishing to Tableau Public"
+          ]
+        },
+        {
+          "title": "Data Storytelling and AI Tools",
+          "topics": [
+            "Turning analysis into a recommendation",
+            "Choosing the right chart",
+            "Presenting to managers",
+            "Using AI assistants in Excel and Power BI safely, and checking their output"
+          ]
+        }
+      ]
+    }
+  ],
+  "practicalIntro": "Brings together everything learned in Phases 1 and 2 through lab exercises, projects and a capstone. Each piece of work is added to the student's portfolio.",
+  "labs": [
+    {
+      "module": "Excel for Data Analysis",
+      "items": [
+        "Clean a messy sales file",
+        "Build a monthly sales dashboard"
+      ]
+    },
+    {
+      "module": "Statistics for Analysts",
+      "items": [
+        "Summarise a dataset and explain the results in plain language"
+      ]
+    },
+    {
+      "module": "SQL for Data Analysis",
+      "items": [
+        "Answer 50 business questions on an e-commerce database",
+        "Prepare data for a dashboard using SQL"
+      ]
+    },
+    {
+      "module": "Power BI",
+      "items": [
+        "Build a sales performance dashboard",
+        "Build an HR attrition dashboard"
+      ]
+    },
+    {
+      "module": "Python for Data Analysis",
+      "items": [
+        "Run a full EDA on a public dataset in Jupyter Notebook"
+      ]
+    },
+    {
+      "module": "Tableau Basics",
+      "items": [
+        "Rebuild one Power BI dashboard in Tableau"
+      ]
+    },
+    {
+      "module": "Data Storytelling and AI Tools",
+      "items": [
+        "Present a 5-minute insight story to the class"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Sales dashboard (Excel)",
+      "what": "Cleaned data and a one-page Excel dashboard"
+    },
+    {
+      "name": "E-commerce SQL case study",
+      "what": "Business questions answered with SQL, on GitHub"
+    },
+    {
+      "name": "Power BI dashboards",
+      "what": "Sales and HR attrition dashboards"
+    },
+    {
+      "name": "Python EDA notebook",
+      "what": "Exploratory analysis of a public dataset"
+    }
+  ],
+  "capstone": {
+    "intro": "Students take one business dataset from raw data to recommendation using SQL, Python and Power BI.",
+    "topics": [
+      "Retail sales and customer analysis",
+      "Bank loan default analysis",
+      "Food delivery operations analysis"
+    ],
+    "submit": "Cleaned dataset, SQL and Python code, Power BI dashboard and a short presentation"
+  },
+  "interviewIntro": "Prepares students to face interviews for data analyst, MIS and reporting roles.",
+  "interviewAreas": [
+    "Excel",
+    "SQL",
+    "Statistics",
+    "Power BI",
+    "Python",
+    "Case questions"
+  ],
+  "mockInterviews": [
+    "Technical mock interviews based on data analyst roles",
+    "Live SQL and Excel tasks",
+    "Presenting your capstone dashboard and findings",
+    "Feedback after each mock interview"
+  ]
+}

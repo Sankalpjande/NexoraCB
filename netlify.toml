@@ -1,0 +1,12 @@
+# Netlify settings for the Nexora website.
+# On every publish, Netlify runs build.js, which gathers the details saved in
+# the admin panel (the "content" folder) into site-data.js.
+[build]
+  command = "node build.js"
+  publish = "."
+
+# Keep the admin panel out of search results.
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"

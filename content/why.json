@@ -1,0 +1,46 @@
+{
+  "points": [
+    {
+      "title": "Industry-focused trainers",
+      "text": "Learn from trainers who work with the same tools and problems you will meet on the job, so what you learn matches what employers expect.",
+      "short": "Trainers who teach what the job actually needs.",
+      "icon": "industry",
+      "key": true
+    },
+    {
+      "title": "Experienced trainers",
+      "text": "Trainers with hands-on industry experience, who explain how the work is really done. [Add trainer experience, for example average years in industry]",
+      "short": "Hands-on industry experience they share in class.",
+      "icon": "experience",
+      "key": true
+    },
+    {
+      "title": "Learn by doing",
+      "text": "Lab exercises in every module, three weeks of projects, and a capstone that you present at the end.",
+      "short": "Labs, projects and a capstone in every course.",
+      "icon": "labs",
+      "key": false
+    },
+    {
+      "title": "Built around real job roles",
+      "text": "Each course is planned around entry-level roles, such as Junior Data Analyst or SOC Analyst L1, and the tools those roles use.",
+      "short": "Planned around the roles you will apply for.",
+      "icon": "target",
+      "key": false
+    },
+    {
+      "title": "AI skills in every course",
+      "text": "Learn how AI tools fit into your role, how to use them well, and how to check what they produce.",
+      "short": "",
+      "icon": "ai",
+      "key": false
+    },
+    {
+      "title": "Interview and placement preparation",
+      "text": "Technical interview practice and mock interviews with feedback in the last two weeks. [Add any placement support you offer, such as job referrals]",
+      "short": "",
+      "icon": "interview",
+      "key": false
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "homeTitle": "Get course details and batch dates",
+  "button": "Send enquiry",
+  "brochureButton": "Download brochure",
+  "successMessage": "Thank you. We have received your enquiry and will get back to you soon.",
+  "brochureSuccessMessage": "Thank you. Your brochure is downloading, and we will be in touch soon.",
+  "errorMessage": "Sorry, something went wrong. Please try again, or contact us on WhatsApp or email.",
+  "consentText": "I agree that Nexora Career Bridge may contact me about courses by phone, WhatsApp or email, as described in the Privacy policy.",
+  "notSureOption": "Not sure yet, help me choose"
+}
