@@ -1,0 +1,262 @@
+{
+  "id": "ba",
+  "order": 1,
+  "name": "Business Analysis",
+  "category": "business",
+  "tag": "Business",
+  "summary": "Gather requirements, write BRDs and user stories, model processes and support Agile teams from client meeting to sign-off.",
+  "duration": "4 months (17 weeks)",
+  "level": "Entry level, for freshers",
+  "nextBatch": "",
+  "brochure": "brochures/nexora-ba-brochure.pdf",
+  "roles": [
+    "Business Analyst Trainee",
+    "Associate Business Analyst",
+    "Junior Business Analyst",
+    "Product Analyst Trainee",
+    "Requirements Analyst"
+  ],
+  "outcomes": [
+    "Explain the Business Analyst role within software projects and Agile teams",
+    "Identify stakeholders and gather requirements through interviews and workshops",
+    "Write a BRD, FRD, user stories with acceptance criteria and a traceability matrix (RTM)",
+    "Draw current and future processes with BPMN and UML diagrams",
+    "Create basic wireframes for a feature",
+    "Manage a product backlog in JIRA and support user acceptance testing"
+  ],
+  "tools": [
+    "MS Word, Excel and PowerPoint",
+    "JIRA",
+    "Confluence",
+    "Figma",
+    "Draw.io / Lucidchart",
+    "Camunda Modeler or BPMN.io",
+    "MySQL",
+    "Postman"
+  ],
+  "certification": "The course is based on widely used business analysis practices (BABOK concepts and Agile). Entry-level certifications such as IIBA ECBA are optional and not included in the fee.",
+  "phases": [
+    {
+      "title": "Basics",
+      "weeks": "Weeks 1–5",
+      "intro": "Builds the foundation of the Business Analyst role: understanding projects and Agile teams, working with stakeholders and writing clear requirements.",
+      "modules": [
+        {
+          "title": "Introduction to Business Analysis",
+          "topics": [
+            "What a Business Analyst does",
+            "BA, Project Manager and Product Owner: how the roles differ",
+            "Business problems, needs and solutions",
+            "Overview of the BABOK knowledge areas"
+          ]
+        },
+        {
+          "title": "Software Development Life Cycle and Agile",
+          "topics": [
+            "SDLC phases",
+            "Waterfall vs Agile",
+            "Scrum roles, events and artifacts",
+            "Kanban basics"
+          ]
+        },
+        {
+          "title": "Stakeholder Analysis and Requirement Gathering",
+          "topics": [
+            "Identifying and mapping stakeholders",
+            "RACI matrix",
+            "Interviews, workshops, questionnaires and observation",
+            "Document analysis",
+            "Writing meeting minutes and follow-ups"
+          ]
+        },
+        {
+          "title": "Requirements Documentation",
+          "topics": [
+            "Business vs functional vs non-functional requirements",
+            "Business rules",
+            "BRD and FRD structure",
+            "Use cases",
+            "User stories and acceptance criteria (Given/When/Then)",
+            "Requirements traceability matrix (RTM)",
+            "Edge cases and exception flows"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Advanced",
+      "weeks": "Weeks 6–12",
+      "intro": "Moves from foundations to full BA practice: modelling processes, designing screens, working with data, managing backlogs and presenting to stakeholders.",
+      "modules": [
+        {
+          "title": "Process Modelling",
+          "topics": [
+            "Current state (AS-IS) and future state (TO-BE)",
+            "Flowcharts",
+            "BPMN 2.0 basics",
+            "UML: use case, activity and sequence diagrams",
+            "Gap analysis"
+          ]
+        },
+        {
+          "title": "Wireframing and UX Basics",
+          "topics": [
+            "Why BAs create wireframes",
+            "User journeys",
+            "Low-fidelity vs high-fidelity design",
+            "Basic usability principles"
+          ]
+        },
+        {
+          "title": "Data Skills for Business Analysts",
+          "topics": [
+            "Excel for BAs: lookups, pivot tables, charts",
+            "SQL basics for checking data",
+            "Reading a dashboard",
+            "APIs explained for BAs, and testing with Postman"
+          ]
+        },
+        {
+          "title": "Agile BA Practice and Tools",
+          "topics": [
+            "Product backlog and refinement",
+            "Prioritisation (MoSCoW)",
+            "Estimation basics",
+            "User acceptance testing (UAT) and test cases",
+            "Change requests"
+          ]
+        },
+        {
+          "title": "Domain Knowledge",
+          "topics": [
+            "Banking, payments and insurance basics",
+            "E-commerce",
+            "Healthcare",
+            "ERP and CRM systems"
+          ]
+        },
+        {
+          "title": "Communication and AI for BAs",
+          "topics": [
+            "Business writing and email etiquette",
+            "Presenting to stakeholders",
+            "Handling conflicting requirements",
+            "Using AI tools to draft and review BA documents, and checking their output"
+          ]
+        }
+      ]
+    }
+  ],
+  "practicalIntro": "Brings together everything learned in Phases 1 and 2 through lab exercises, projects and a capstone. Each piece of work is added to the student's portfolio.",
+  "labs": [
+    {
+      "module": "Introduction to Business Analysis",
+      "items": [
+        "Analyse a real job description for a BA trainee"
+      ]
+    },
+    {
+      "module": "Software Development Life Cycle and Agile",
+      "items": [
+        "Run a mock sprint planning session"
+      ]
+    },
+    {
+      "module": "Stakeholder Analysis and Requirement Gathering",
+      "items": [
+        "Role-play a client requirement interview",
+        "Create a stakeholder map and RACI"
+      ]
+    },
+    {
+      "module": "Requirements Documentation",
+      "items": [
+        "Write a BRD for a food delivery app",
+        "Convert requirements into user stories",
+        "Build an RTM"
+      ]
+    },
+    {
+      "module": "Process Modelling",
+      "items": [
+        "Model a loan approval process in BPMN",
+        "Draw use case and activity diagrams"
+      ]
+    },
+    {
+      "module": "Wireframing and UX Basics",
+      "items": [
+        "Wireframe a patient appointment booking app in Figma"
+      ]
+    },
+    {
+      "module": "Data Skills for Business Analysts",
+      "items": [
+        "Validate requirements against sample data with SQL",
+        "Call a test API in Postman"
+      ]
+    },
+    {
+      "module": "Agile BA Practice and Tools",
+      "items": [
+        "Set up and manage a backlog in JIRA",
+        "Document the project in Confluence",
+        "Write UAT test cases"
+      ]
+    },
+    {
+      "module": "Domain Knowledge",
+      "items": [
+        "Prepare a one-page domain note for an interview"
+      ]
+    },
+    {
+      "module": "Communication and AI for BAs",
+      "items": [
+        "Present a requirements walkthrough to a mock client"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Food delivery app BRD",
+      "what": "Business requirements document with user stories and RTM"
+    },
+    {
+      "name": "Loan approval process",
+      "what": "AS-IS and TO-BE BPMN models with gap analysis"
+    },
+    {
+      "name": "Appointment app wireframes",
+      "what": "Figma wireframes and user journey"
+    },
+    {
+      "name": "JIRA backlog",
+      "what": "Prioritised backlog with acceptance criteria and UAT cases"
+    }
+  ],
+  "capstone": {
+    "intro": "Students act as the Business Analyst on a case study, from client meeting to sign-off.",
+    "topics": [
+      "Online learning platform",
+      "Hospital appointment and billing system",
+      "Digital wallet for a small business"
+    ],
+    "submit": "Full BA pack: BRD, FRD, BPMN diagrams, wireframes, RTM, backlog and UAT plan, plus a client presentation"
+  },
+  "interviewIntro": "Prepares students to face interviews for Business Analyst and requirements analyst roles.",
+  "interviewAreas": [
+    "BA fundamentals",
+    "Requirement gathering",
+    "Documentation",
+    "Agile and Scrum",
+    "Process modelling",
+    "Scenario questions"
+  ],
+  "mockInterviews": [
+    "Mock interviews based on Business Analyst roles",
+    "Case-study rounds: gathering requirements from a mock client",
+    "Presenting your capstone BA pack",
+    "Feedback after each mock interview"
+  ]
+}

@@ -1,0 +1,164 @@
+# Admin panel settings (Decap CMS). Sign-in is with GitHub, through Netlify.
+# Only people with write access to the GitHub repository can sign in.
+backend:
+  name: github
+  repo: Sankalpjande/NexoraCB
+  branch: main
+  commit_messages:
+    create: "Admin: add {{collection}} \"{{slug}}\""
+    update: "Admin: update {{collection}} \"{{slug}}\""
+    delete: "Admin: delete {{collection}} \"{{slug}}\""
+    uploadMedia: "Admin: upload {{path}}"
+    deleteMedia: "Admin: delete {{path}}"
+
+# Changes are saved as drafts first and go live only when you press Publish.
+# This keeps half-finished edits off the site and saves Netlify credits.
+publish_mode: editorial_workflow
+
+site_url: https://nexoracbpune.com
+logo:
+  src: /images/logo-full.png
+
+media_folder: images/uploads
+public_folder: images/uploads
+
+collections:
+  - name: settings
+    label: Site settings
+    editor: { preview: false }
+    files:
+      - name: contact
+        label: Contact and site settings
+        file: content/settings.json
+        format: json
+        fields:
+          - { name: whatsappNumber, label: "WhatsApp / mobile number", widget: string, required: false,
+              hint: "Digits only, with country code and no plus sign. Example: 917745801358",
+              pattern: ['^(\d{10,15})?$', "Use digits only, with country code, for example 917745801358"] }
+          - { name: email, label: "Enquiry email address", widget: string, required: false,
+              pattern: ['^([^\s@]+@[^\s@]+\.[^\s@]+)?$', "Enter a valid email address"] }
+          - { name: address, label: "Address", widget: text, required: false, hint: "Shown in the footer and on the Contact page" }
+          - { name: hours, label: "Office or visiting hours", widget: string, required: false, hint: "Example: Monday to Saturday, 10 am to 7 pm" }
+          - { name: mapEmbedUrl, label: "Google Maps embed link", widget: string, required: false,
+              hint: "In Google Maps: Share > Embed a map > copy only the link inside src=\"...\"" }
+          - { name: heroVideo, label: "Home page video (optional)", widget: file, required: false, media_folder: /media, public_folder: media,
+              hint: "Short .mp4 played behind the home page heading. Leave empty to keep the animation." }
+          - { name: heroVideoPoster, label: "Video still image (optional)", widget: image, required: false }
+          - { name: formEndpoint, label: "Other form service link (advanced)", widget: string, required: false,
+              hint: "Leave empty. Enquiries then go to Netlify > Forms. Only fill this if you move to another form service." }
+
+      - name: form
+        label: Enquiry form wording
+        file: content/form.json
+        format: json
+        fields:
+          - { name: homeTitle, label: "Heading of the home page form", widget: string, required: false }
+          - { name: button, label: "Button text", widget: string }
+          - { name: brochureButton, label: "Button text in the brochure popup", widget: string }
+          - { name: successMessage, label: "Message after an enquiry is sent", widget: text }
+          - { name: brochureSuccessMessage, label: "Message after a brochure request", widget: text }
+          - { name: errorMessage, label: "Message if sending fails", widget: text }
+          - { name: consentText, label: "Consent checkbox text", widget: text,
+              hint: "The words \"Privacy policy\" become a link to the privacy page. Change wording only after checking with your legal reviewer." }
+          - { name: notSureOption, label: "\"Not sure\" option in the course list", widget: string }
+
+  - name: why
+    label: Why Nexora
+    editor: { preview: false }
+    files:
+      - name: why
+        label: Why Nexora points
+        file: content/why.json
+        format: json
+        fields:
+          - name: points
+            label: Points
+            label_singular: point
+            widget: list
+            summary: "{{fields.title}}"
+            hint: "Shown on the home page. Points with a short version also show on every course page. Text in [square brackets] shows as a highlighted placeholder."
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: text, label: "Full text (home page)", widget: text }
+              - { name: short, label: "Short text (course pages, optional)", widget: string, required: false }
+              - { name: icon, label: Icon, widget: select, default: target,
+                  options: [ { label: Factory, value: industry }, { label: Medal, value: experience }, { label: Lab flask, value: labs },
+                             { label: Target, value: target }, { label: AI chip, value: ai }, { label: Chat bubble, value: interview } ] }
+              - { name: key, label: "Highlight this point", widget: boolean, default: false, required: false }
+
+  - name: courses
+    label: Courses
+    label_singular: Course
+    folder: content/courses
+    extension: json
+    format: json
+    create: true
+    delete: true
+    slug: "{{id}}"
+    identifier_field: name
+    summary: "{{order}}. {{name}}"
+    sortable_fields: [order, name]
+    editor: { preview: false }
+    fields:
+      - { name: id, label: "Short code", widget: string,
+          hint: "Lowercase letters only, used in the page address (course.html?c=ba). Do not change it for an existing course.",
+          pattern: ['^[a-z0-9-]+$', "Lowercase letters, numbers and hyphens only"] }
+      - { name: order, label: "Position in lists", widget: number, value_type: int, default: 10, hint: "1 shows first" }
+      - { name: hidden, label: "Hide this course from the website", widget: boolean, default: false, required: false }
+      - { name: name, label: "Course name", widget: string }
+      - { name: category, label: "Category (for the filter buttons)", widget: select, options: [ { label: Business, value: business }, { label: Tech, value: tech } ] }
+      - { name: tag, label: "Tag shown on the card", widget: string }
+      - { name: summary, label: "Short summary", widget: text }
+      - { name: duration, label: Duration, widget: string }
+      - { name: level, label: Level, widget: string }
+      - { name: nextBatch, label: "Next batch dates", widget: string, required: false, hint: "Example: 5 January 2027 (weekday batch). Empty shows [Add batch dates]." }
+      - { name: brochure, label: "Brochure PDF", widget: file, required: false, media_folder: /brochures, public_folder: brochures,
+          hint: "Upload a new PDF when the syllabus changes. The PDF does not update by itself." }
+      - { name: roles, label: "Roles you can apply for", widget: list, field: { name: item, label: Role, widget: string } }
+      - { name: outcomes, label: "What you will be able to do", widget: list, field: { name: item, label: Outcome, widget: string } }
+      - { name: tools, label: "Tools and software", widget: list, field: { name: item, label: Tool, widget: string } }
+      - { name: certification, label: Certification, widget: text }
+      - name: phases
+        label: "Syllabus: Phases 1 and 2 (teaching phases)"
+        label_singular: phase
+        widget: list
+        summary: "{{fields.title}} ({{fields.weeks}})"
+        fields:
+          - { name: title, label: Title, widget: string }
+          - { name: weeks, label: Weeks, widget: string }
+          - { name: intro, label: Introduction, widget: text }
+          - name: modules
+            label: Modules
+            label_singular: module
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: "Module title", widget: string }
+              - { name: topics, label: Topics, widget: list, field: { name: item, label: Topic, widget: string } }
+      - { name: practicalIntro, label: "Syllabus: Practical phase introduction", widget: text }
+      - name: labs
+        label: "Syllabus: Lab exercises"
+        label_singular: lab group
+        widget: list
+        summary: "{{fields.module}}"
+        fields:
+          - { name: module, label: Module, widget: string }
+          - { name: items, label: Exercises, widget: list, field: { name: item, label: Exercise, widget: string } }
+      - name: projects
+        label: "Syllabus: Projects"
+        label_singular: project
+        widget: list
+        summary: "{{fields.name}}"
+        fields:
+          - { name: name, label: "Project name", widget: string }
+          - { name: what, label: "What you build", widget: text }
+      - name: capstone
+        label: "Syllabus: Capstone project"
+        widget: object
+        fields:
+          - { name: intro, label: Introduction, widget: text }
+          - { name: topics, label: "Sample topics", widget: list, field: { name: item, label: Topic, widget: string } }
+          - { name: submit, label: "What students submit", widget: text }
+      - { name: interviewIntro, label: "Syllabus: Interview preparation introduction", widget: text }
+      - { name: interviewAreas, label: "Interview question areas", widget: list, field: { name: item, label: Area, widget: string } }
+      - { name: mockInterviews, label: "Mock interviews", widget: list, field: { name: item, label: Item, widget: string } }

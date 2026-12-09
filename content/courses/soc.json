@@ -1,0 +1,286 @@
+{
+  "id": "soc",
+  "order": 3,
+  "name": "Cyber Security & SOC Analyst",
+  "category": "tech",
+  "tag": "Tech",
+  "summary": "Monitor alerts, investigate incidents and assess vulnerabilities the way an L1 SOC analyst does.",
+  "duration": "4 months (17 weeks)",
+  "level": "Entry level, for freshers",
+  "nextBatch": "",
+  "brochure": "brochures/nexora-soc-brochure.pdf",
+  "roles": [
+    "SOC Analyst L1",
+    "Security Analyst Trainee",
+    "Incident Response Trainee",
+    "Vulnerability Assessment Trainee",
+    "IT Security Support Executive"
+  ],
+  "outcomes": [
+    "Explain how networks, operating systems and common attacks work",
+    "Monitor security alerts in a SIEM and triage them using a standard L1 workflow",
+    "Investigate phishing emails, suspicious logins and malware alerts, and write a clear incident report",
+    "Run vulnerability scans, rate findings with CVSS and write a vulnerability assessment report",
+    "Understand India's incident and breach reporting timelines (CERT-In and DPDP)",
+    "Present a GitHub portfolio of lab work, reports and a capstone investigation"
+  ],
+  "tools": [
+    "Wireshark",
+    "Cisco Packet Tracer",
+    "Kali Linux",
+    "Ubuntu",
+    "Windows Server",
+    "Nmap",
+    "Metasploit",
+    "Burp Suite Community",
+    "Nessus Essentials / OpenVAS",
+    "Splunk (free)",
+    "Wazuh",
+    "TheHive",
+    "Autopsy",
+    "CyberChef",
+    "Python"
+  ],
+  "certification": "The syllabus covers topics found in entry-level industry certifications such as CompTIA Security+ and CEH. Certification exams are optional and not included in the fee.",
+  "phases": [
+    {
+      "title": "Basics",
+      "weeks": "Weeks 1–5",
+      "intro": "Builds the foundation every security role needs: how networks and operating systems work, core security concepts, and how attackers think.",
+      "modules": [
+        {
+          "title": "Networking Fundamentals",
+          "topics": [
+            "OSI and TCP/IP models",
+            "IP addressing and subnetting",
+            "Common ports and protocols (DNS, HTTP/S, DHCP, SMTP, SSH)",
+            "Routers, switches, firewalls, VPNs and proxies"
+          ]
+        },
+        {
+          "title": "Linux and Windows for Security",
+          "topics": [
+            "Linux command line, users, permissions and services",
+            "Windows administration basics and Event Viewer",
+            "Important Windows Event IDs for security",
+            "Active Directory basics: users, groups, policies"
+          ]
+        },
+        {
+          "title": "Security Fundamentals and Cryptography",
+          "topics": [
+            "CIA triad, threats, vulnerabilities and risk",
+            "Encryption, hashing, digital signatures and PKI",
+            "Types of attackers and attack stages",
+            "Introduction to MITRE ATT&CK"
+          ]
+        },
+        {
+          "title": "Ethical Hacking Essentials",
+          "topics": [
+            "Reconnaissance and information gathering",
+            "Scanning and enumeration",
+            "Password attacks and exploitation basics",
+            "Malware types and social engineering",
+            "Ethics, scope and legal boundaries of testing"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Advanced",
+      "weeks": "Weeks 6–12",
+      "intro": "Moves from foundations to the day-to-day work of a security analyst: finding weaknesses, monitoring alerts, responding to incidents and meeting reporting rules.",
+      "modules": [
+        {
+          "title": "Web Application Security",
+          "topics": [
+            "How web applications work",
+            "OWASP Top 10",
+            "SQL injection, cross-site scripting and broken authentication",
+            "API security basics"
+          ]
+        },
+        {
+          "title": "Vulnerability Assessment and Reporting",
+          "topics": [
+            "Vulnerability scanning process",
+            "CVSS scoring and prioritisation",
+            "False positives and verification",
+            "Writing a vulnerability assessment report"
+          ]
+        },
+        {
+          "title": "SOC Operations and SIEM (Core Module)",
+          "topics": [
+            "What a SOC does: L1, L2 and L3 roles, shifts and handovers",
+            "Log sources and log collection",
+            "SIEM searches, dashboards and correlation rules",
+            "Alert triage: enrich, classify, escalate and document",
+            "Phishing email analysis",
+            "Ticketing and case management"
+          ]
+        },
+        {
+          "title": "Incident Response and Forensics Basics",
+          "topics": [
+            "Incident response lifecycle (NIST)",
+            "Indicators of compromise (IOCs)",
+            "Disk and memory evidence basics",
+            "Chain of custody"
+          ]
+        },
+        {
+          "title": "Cloud Security Basics",
+          "topics": [
+            "Shared responsibility model",
+            "Identity and access management",
+            "Cloud logs and common misconfigurations"
+          ]
+        },
+        {
+          "title": "GRC and India Compliance",
+          "topics": [
+            "Security policies and ISO 27001 overview",
+            "CERT-In 6-hour incident reporting",
+            "DPDP Act and Rules: 72-hour breach reporting",
+            "Basics of audits and controls"
+          ]
+        },
+        {
+          "title": "Python and AI for Security",
+          "topics": [
+            "Python basics for log handling",
+            "Automating repetitive SOC tasks",
+            "Using AI assistants safely in triage"
+          ]
+        }
+      ]
+    }
+  ],
+  "practicalIntro": "Brings together everything learned in Phases 1 and 2 through lab exercises, projects and a capstone. Each piece of work is added to the student's portfolio.",
+  "labs": [
+    {
+      "module": "Networking Fundamentals",
+      "items": [
+        "Build a small network in Packet Tracer",
+        "Capture and read traffic in Wireshark",
+        "Identify suspicious traffic in a sample PCAP file"
+      ]
+    },
+    {
+      "module": "Linux and Windows for Security",
+      "items": [
+        "Set up Kali and Ubuntu virtual machines",
+        "Build a small Active Directory lab",
+        "Find failed-login events in Windows logs"
+      ]
+    },
+    {
+      "module": "Security Fundamentals and Cryptography",
+      "items": [
+        "Encode, decode and hash data with CyberChef",
+        "Map a known attack to MITRE ATT&CK techniques"
+      ]
+    },
+    {
+      "module": "Ethical Hacking Essentials",
+      "items": [
+        "Scan a lab network with Nmap",
+        "Exploit a deliberately vulnerable machine with Metasploit",
+        "Run a password attack in the lab with Hydra"
+      ]
+    },
+    {
+      "module": "Web Application Security",
+      "items": [
+        "Intercept and change requests with Burp Suite Community",
+        "Find and document flaws in DVWA and OWASP Juice Shop"
+      ]
+    },
+    {
+      "module": "Vulnerability Assessment and Reporting",
+      "items": [
+        "Scan lab machines with Nessus Essentials or OpenVAS",
+        "Write a vulnerability assessment report"
+      ]
+    },
+    {
+      "module": "SOC Operations and SIEM (Core Module)",
+      "items": [
+        "Write Splunk searches (SPL) for common attacks",
+        "Set up Wazuh and monitor an endpoint",
+        "Triage a queue of practice alerts",
+        "Investigate a phishing email and write the report"
+      ]
+    },
+    {
+      "module": "Incident Response and Forensics Basics",
+      "items": [
+        "Extract IOCs from a sample incident",
+        "Examine a disk image with Autopsy"
+      ]
+    },
+    {
+      "module": "Cloud Security Basics",
+      "items": [
+        "Review cloud activity logs on a free-tier account",
+        "Find a misconfigured storage permission"
+      ]
+    },
+    {
+      "module": "GRC and India Compliance",
+      "items": [
+        "Draft a breach-response checklist with reporting timelines"
+      ]
+    },
+    {
+      "module": "Python and AI for Security",
+      "items": [
+        "Write a script that parses logs and flags failed logins"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Traffic analysis report",
+      "what": "Analyse a capture file and report suspicious activity"
+    },
+    {
+      "name": "Web vulnerability report",
+      "what": "Find, rate and document flaws in a test web application"
+    },
+    {
+      "name": "SIEM detection pack",
+      "what": "A set of Splunk searches and a dashboard for common attacks, on GitHub"
+    },
+    {
+      "name": "Phishing and incident reports",
+      "what": "Three written investigations from practice alerts"
+    }
+  ],
+  "capstone": {
+    "intro": "In teams, students investigate a simulated attack on a lab company from first alert to final report.",
+    "topics": [
+      "Detect and investigate a brute-force attack followed by suspicious activity",
+      "Investigate a phishing campaign that led to a malware infection",
+      "Assess and report the vulnerabilities of a test web application, then build detections for them"
+    ],
+    "submit": "SOC incident report, vulnerability assessment report and a short presentation"
+  },
+  "interviewIntro": "Prepares students to face interviews for SOC and security analyst roles.",
+  "interviewAreas": [
+    "Networking",
+    "Operating systems and logs",
+    "Security concepts and attacks",
+    "SOC and SIEM",
+    "Scenario questions",
+    "Vulnerability management and compliance"
+  ],
+  "mockInterviews": [
+    "Technical mock interviews based on SOC and security analyst roles",
+    "Scenario-based rounds: investigating an alert out loud",
+    "Explaining your capstone project and portfolio to an interviewer",
+    "Feedback after each mock interview"
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "id": "hr",
+  "order": 5,
+  "name": "HR & Talent Acquisition",
+  "category": "business",
+  "tag": "Business",
+  "summary": "Run the full hiring cycle, from job description to joining, and handle core HR operations, payroll basics and compliance.",
+  "duration": "4 months (17 weeks)",
+  "level": "Entry level, for freshers",
+  "nextBatch": "",
+  "brochure": "brochures/nexora-hr-brochure.pdf",
+  "roles": [
+    "Talent Acquisition / Recruitment Executive",
+    "IT Recruiter",
+    "HR Executive Trainee",
+    "HR Operations Executive"
+  ],
+  "outcomes": [
+    "Run the full hiring cycle: job description, sourcing, screening, interviews, offer and joining",
+    "Source candidates using job portals, LinkedIn and Boolean search",
+    "Use an applicant tracking system and maintain recruitment trackers",
+    "Handle onboarding, attendance, leave and payroll basics",
+    "Explain key Indian labour law requirements, including the new Labour Codes and POSH",
+    "Prepare standard HR letters and documents"
+  ],
+  "tools": [
+    "MS Excel and Word",
+    "LinkedIn",
+    "Job portals (for example Naukri)",
+    "Free applicant tracking system",
+    "HRMS demos",
+    "AI writing assistants"
+  ],
+  "certification": "Students receive a course completion certificate. Employers hiring entry-level recruiters focus on practical sourcing and communication skills.",
+  "phases": [
+    {
+      "title": "Basics",
+      "weeks": "Weeks 1–5",
+      "intro": "Builds the foundation of HR and recruitment: how HR works, how to hire from start to finish, and how to onboard new employees.",
+      "modules": [
+        {
+          "title": "HR Fundamentals",
+          "topics": [
+            "Role of HR in an organisation",
+            "HR functions and career paths",
+            "Organisation structures",
+            "Employee lifecycle"
+          ]
+        },
+        {
+          "title": "Talent Acquisition: End to End",
+          "topics": [
+            "Manpower planning and hiring requests",
+            "Writing job descriptions",
+            "Sourcing channels: job portals, LinkedIn, referrals, campus hiring",
+            "Boolean search",
+            "Resume screening and phone screening",
+            "Interview types and scheduling",
+            "Salary discussion, offers and negotiation",
+            "Background verification",
+            "IT recruitment: understanding tech roles and skills"
+          ]
+        },
+        {
+          "title": "Recruitment Tools and Trackers",
+          "topics": [
+            "Applicant tracking systems (ATS)",
+            "Job portal operations",
+            "Excel recruitment trackers",
+            "Recruitment measures: time to hire, offer acceptance rate"
+          ]
+        },
+        {
+          "title": "Onboarding and Induction",
+          "topics": [
+            "Pre-joining formalities",
+            "Joining documentation",
+            "Induction programmes",
+            "Probation and confirmation"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Advanced",
+      "weeks": "Weeks 6–12",
+      "intro": "Moves from hiring to wider HR work: payroll, labour law compliance, performance, HR documents and modern HR tools.",
+      "modules": [
+        {
+          "title": "HR Operations and Payroll Basics",
+          "topics": [
+            "Attendance and leave management",
+            "Salary structure: CTC, gross and net pay",
+            "PF, ESI, professional tax and TDS basics",
+            "Full and final settlement",
+            "Exit process"
+          ]
+        },
+        {
+          "title": "Labour Laws and Compliance",
+          "topics": [
+            "The four Labour Codes (in force from 21 November 2025): Wages, Industrial Relations, Social Security, and Occupational Safety",
+            "POSH Act and internal committee",
+            "Maternity benefit and gratuity",
+            "Maharashtra Shops and Establishments basics",
+            "Employee records and registers"
+          ]
+        },
+        {
+          "title": "Performance and Employee Engagement",
+          "topics": [
+            "Goal setting and appraisals",
+            "Feedback conversations",
+            "Engagement activities",
+            "Grievance handling"
+          ]
+        },
+        {
+          "title": "HR Documentation and Communication",
+          "topics": [
+            "Offer, appointment and experience letters",
+            "HR policies and the employee handbook",
+            "Professional emails and calls"
+          ]
+        },
+        {
+          "title": "HRMS and AI in HR",
+          "topics": [
+            "HRMS tools overview (demos of common platforms)",
+            "Using AI to draft JDs and screen resumes",
+            "Bias, privacy and fair use of AI in hiring"
+          ]
+        }
+      ]
+    }
+  ],
+  "practicalIntro": "Brings together everything learned in Phases 1 and 2 through lab exercises, projects and a capstone. Each piece of work is added to the student's portfolio.",
+  "labs": [
+    {
+      "module": "HR Fundamentals",
+      "items": [
+        "Map the HR functions of a sample company"
+      ]
+    },
+    {
+      "module": "Talent Acquisition: End to End",
+      "items": [
+        "Write job descriptions for three roles",
+        "Source candidates with Boolean search",
+        "Role-play screening calls and salary discussions"
+      ]
+    },
+    {
+      "module": "Recruitment Tools and Trackers",
+      "items": [
+        "Manage a hiring pipeline in a free ATS",
+        "Build a recruitment tracker in Excel"
+      ]
+    },
+    {
+      "module": "Onboarding and Induction",
+      "items": [
+        "Create an onboarding checklist and induction plan"
+      ]
+    },
+    {
+      "module": "HR Operations and Payroll Basics",
+      "items": [
+        "Calculate a sample payslip",
+        "Process a mock full and final settlement"
+      ]
+    },
+    {
+      "module": "Labour Laws and Compliance",
+      "items": [
+        "Prepare a compliance checklist for a small company"
+      ]
+    },
+    {
+      "module": "Performance and Employee Engagement",
+      "items": [
+        "Plan an employee engagement calendar"
+      ]
+    },
+    {
+      "module": "HR Documentation and Communication",
+      "items": [
+        "Draft a set of standard HR letters"
+      ]
+    },
+    {
+      "module": "HRMS and AI in HR",
+      "items": [
+        "Use an AI tool to draft a JD and review it for bias"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Job description pack",
+      "what": "JDs and sourcing strategy for three roles"
+    },
+    {
+      "name": "Sourcing sprint",
+      "what": "Shortlist of candidates for a live-style requirement"
+    },
+    {
+      "name": "Payroll exercise",
+      "what": "Payslips and a full and final settlement"
+    },
+    {
+      "name": "Compliance checklist",
+      "what": "Labour law checklist for a sample company"
+    }
+  ],
+  "capstone": {
+    "intro": "Students run a mock hiring drive for a company, from hiring request to joining.",
+    "topics": [
+      "Hire 5 freshers for an IT services company",
+      "Hire sales executives for a retail chain",
+      "Set up hiring and onboarding for a new startup"
+    ],
+    "submit": "JDs, sourcing report, interview plan, tracker, offer letters, onboarding plan and a final presentation"
+  },
+  "interviewIntro": "Prepares students to face interviews for recruiter, talent acquisition and HR executive roles.",
+  "interviewAreas": [
+    "HR basics",
+    "Recruitment",
+    "Recruitment tools and measures",
+    "Payroll basics",
+    "Labour laws and compliance",
+    "Scenario questions"
+  ],
+  "mockInterviews": [
+    "Mock interviews based on recruiter and HR executive roles",
+    "Role-play rounds: screening calls and salary discussions",
+    "Presenting your capstone hiring drive",
+    "Feedback after each mock interview"
+  ]
+}

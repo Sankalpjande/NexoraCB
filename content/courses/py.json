@@ -1,0 +1,256 @@
+{
+  "id": "py",
+  "order": 4,
+  "name": "Python Development with AI Integration",
+  "category": "tech",
+  "tag": "Tech",
+  "summary": "Build and deploy web apps and APIs with Python, Django and FastAPI, then add AI features using LLMs.",
+  "duration": "4 months (17 weeks)",
+  "level": "Entry level, for freshers",
+  "nextBatch": "",
+  "brochure": "brochures/nexora-py-brochure.pdf",
+  "roles": [
+    "Python Developer Trainee",
+    "Junior Backend Developer",
+    "Software Engineer Trainee",
+    "Junior AI Application Developer"
+  ],
+  "outcomes": [
+    "Write clean Python programs using functions, object-oriented programming and error handling",
+    "Design a database and work with it using SQL and Python",
+    "Build web applications with Django and REST APIs with FastAPI",
+    "Add AI features to an application using large language model (LLM) APIs",
+    "Build a basic document question-answering assistant (RAG)",
+    "Use Git and GitHub, and deploy an application to the cloud"
+  ],
+  "tools": [
+    "Python",
+    "VS Code",
+    "Git and GitHub",
+    "MySQL / PostgreSQL",
+    "SQLAlchemy",
+    "Django",
+    "FastAPI",
+    "Postman",
+    "LLM APIs",
+    "LangChain (introduction)",
+    "Docker",
+    "Cloud free tier"
+  ],
+  "certification": "Students receive a course completion certificate. No external certification is required for entry-level Python roles; the GitHub portfolio is the main proof of skill.",
+  "phases": [
+    {
+      "title": "Basics",
+      "weeks": "Weeks 1–5",
+      "intro": "Builds strong programming foundations: writing Python, using Git, understanding how the web works and working with databases.",
+      "modules": [
+        {
+          "title": "Python Programming Fundamentals",
+          "topics": [
+            "Setting up Python and VS Code",
+            "Variables, data types and operators",
+            "Conditions and loops",
+            "Functions",
+            "Strings, lists, tuples, sets and dictionaries",
+            "Reading error messages and debugging"
+          ]
+        },
+        {
+          "title": "Git, GitHub and Developer Tools",
+          "topics": [
+            "Version control concepts",
+            "Git commands: commit, branch, merge",
+            "GitHub repositories and pull requests",
+            "Linux command-line basics"
+          ]
+        },
+        {
+          "title": "Web Basics for Developers",
+          "topics": [
+            "HTML and CSS essentials",
+            "JavaScript basics",
+            "How HTTP and REST work",
+            "JSON and API concepts"
+          ]
+        },
+        {
+          "title": "Databases and SQL",
+          "topics": [
+            "Relational databases and table design",
+            "SQL: create, read, update, delete",
+            "Joins, grouping and subqueries",
+            "Connecting Python to MySQL or PostgreSQL",
+            "ORM basics with SQLAlchemy"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Advanced",
+      "weeks": "Weeks 6–12",
+      "intro": "Moves from foundations to building real applications: object-oriented design, web apps, APIs, AI features and deployment.",
+      "modules": [
+        {
+          "title": "Advanced Python and OOP",
+          "topics": [
+            "Classes, objects, inheritance and polymorphism",
+            "Modules, packages and virtual environments",
+            "Exception handling",
+            "Working with files, CSV and JSON",
+            "Introduction to testing with pytest"
+          ]
+        },
+        {
+          "title": "Web Development with Django",
+          "topics": [
+            "Django project structure (models, views, templates)",
+            "Admin panel",
+            "Forms and validation",
+            "User login and permissions",
+            "Connecting to a database"
+          ]
+        },
+        {
+          "title": "REST APIs with FastAPI",
+          "topics": [
+            "Designing REST endpoints",
+            "Request and response models with Pydantic",
+            "Authentication with JWT",
+            "API documentation with Swagger",
+            "Testing APIs with Postman"
+          ]
+        },
+        {
+          "title": "AI Integration with LLMs",
+          "topics": [
+            "How large language models work, in plain terms",
+            "Prompt writing for developers",
+            "Calling LLM APIs from Python",
+            "Getting structured (JSON) answers from a model",
+            "Embeddings and vector search basics",
+            "Retrieval-augmented generation (RAG)",
+            "API key security, cost control and responsible AI"
+          ]
+        },
+        {
+          "title": "Deployment Basics",
+          "topics": [
+            "Environment variables and configuration",
+            "Docker basics",
+            "Deploying an app to a cloud platform"
+          ]
+        }
+      ]
+    }
+  ],
+  "practicalIntro": "Brings together everything learned in Phases 1 and 2 through lab exercises, projects and a capstone. Each piece of work is added to the student's portfolio.",
+  "labs": [
+    {
+      "module": "Python Programming Fundamentals",
+      "items": [
+        "Daily coding exercises",
+        "Build a command-line expense tracker"
+      ]
+    },
+    {
+      "module": "Git, GitHub and Developer Tools",
+      "items": [
+        "Publish your projects to GitHub",
+        "Practise a team workflow with branches"
+      ]
+    },
+    {
+      "module": "Web Basics for Developers",
+      "items": [
+        "Build a simple responsive web page",
+        "Call a public API from the browser"
+      ]
+    },
+    {
+      "module": "Databases and SQL",
+      "items": [
+        "Design a database for a small shop",
+        "Write queries for real business questions"
+      ]
+    },
+    {
+      "module": "Advanced Python and OOP",
+      "items": [
+        "Build a library management system using classes",
+        "Write unit tests for your code"
+      ]
+    },
+    {
+      "module": "Web Development with Django",
+      "items": [
+        "Build a blog or job-board application with user login"
+      ]
+    },
+    {
+      "module": "REST APIs with FastAPI",
+      "items": [
+        "Build a task-manager API with login",
+        "Test every endpoint in Postman"
+      ]
+    },
+    {
+      "module": "AI Integration with LLMs",
+      "items": [
+        "Add an AI text summariser to your Django app",
+        "Build a chatbot that answers questions from PDF documents"
+      ]
+    },
+    {
+      "module": "Deployment Basics",
+      "items": [
+        "Containerise and deploy one of your projects"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Expense tracker",
+      "what": "Command-line app using core Python"
+    },
+    {
+      "name": "Library management system",
+      "what": "Object-oriented app with file storage and tests"
+    },
+    {
+      "name": "Job-board web app",
+      "what": "Django application with login and a database"
+    },
+    {
+      "name": "Task-manager API",
+      "what": "FastAPI service with authentication and documentation"
+    },
+    {
+      "name": "Document Q&A chatbot",
+      "what": "AI assistant that answers questions from uploaded documents"
+    }
+  ],
+  "capstone": {
+    "intro": "In teams, students build and deploy a complete web application with at least one AI feature.",
+    "topics": [
+      "AI resume screener that matches resumes to job descriptions",
+      "Customer support assistant that answers from a company FAQ",
+      "Expense manager that sorts transactions into categories using AI"
+    ],
+    "submit": "Deployed application, GitHub repository with documentation, and a demo presentation"
+  },
+  "interviewIntro": "Prepares students to face interviews for Python developer and junior backend or AI application roles.",
+  "interviewAreas": [
+    "Core Python",
+    "Object-oriented programming",
+    "Databases and SQL",
+    "Web and APIs",
+    "AI integration",
+    "Coding round practice"
+  ],
+  "mockInterviews": [
+    "Technical mock interviews based on Python developer roles",
+    "Live coding rounds with common fresher problems",
+    "Explaining your capstone project, code and design choices",
+    "Feedback after each mock interview"
+  ]
+}
