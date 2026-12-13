@@ -2,8 +2,8 @@
    Do not edit it by hand: change details in the admin panel (/admin) instead. */
 window.SITE_DATA = {
   "settings": {
-    "whatsappNumber": "917745801358",
-    "email": "info@nexora.com",
+    "whatsappNumber": "918380831296",
+    "email": "info@nexoracbpune.com",
     "address": "JM Road, Pune",
     "hours": "",
     "mapEmbedUrl": "",
@@ -31,7 +31,7 @@ window.SITE_DATA = {
     },
     {
       "title": "Experienced trainers",
-      "text": "Trainers with hands-on industry experience, who explain how the work is really done. [Add trainer experience, for example average years in industry]",
+      "text": "Trainers with hands-on industry experience, who explain how the work is really done.",
       "short": "Hands-on industry experience they share in class.",
       "icon": "experience",
       "key": true
@@ -59,7 +59,7 @@ window.SITE_DATA = {
     },
     {
       "title": "Interview and placement preparation",
-      "text": "Technical interview practice and mock interviews with feedback in the last two weeks. [Add any placement support you offer, such as job referrals]",
+      "text": "Technical interview practice and mock interviews with feedback in the last two weeks.",
       "short": "",
       "icon": "interview",
       "key": false

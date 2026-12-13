@@ -17,7 +17,7 @@ publish_mode: editorial_workflow
 
 site_url: https://nexoracbpune.com
 logo:
-  src: /images/logo-full.png
+  src: /images/logo-light.png
 
 media_folder: images/uploads
 public_folder: images/uploads
@@ -33,8 +33,8 @@ collections:
         format: json
         fields:
           - { name: whatsappNumber, label: "WhatsApp / mobile number", widget: string, required: false,
-              hint: "Digits only, with country code and no plus sign. Example: 917745801358",
-              pattern: ['^(\d{10,15})?$', "Use digits only, with country code, for example 917745801358"] }
+              hint: "Digits only, with country code and no plus sign. Example: 918380831296",
+              pattern: ['^(\d{10,15})?$', "Use digits only, with country code, for example 918380831296"] }
           - { name: email, label: "Enquiry email address", widget: string, required: false,
               pattern: ['^([^\s@]+@[^\s@]+\.[^\s@]+)?$', "Enter a valid email address"] }
           - { name: address, label: "Address", widget: text, required: false, hint: "Shown in the footer and on the Contact page" }
@@ -111,7 +111,7 @@ collections:
       - { name: summary, label: "Short summary", widget: text }
       - { name: duration, label: Duration, widget: string }
       - { name: level, label: Level, widget: string }
-      - { name: nextBatch, label: "Next batch dates", widget: string, required: false, hint: "Example: 5 January 2027 (weekday batch). Empty shows [Add batch dates]." }
+      - { name: nextBatch, label: "Next batch dates", widget: string, required: false, hint: "Example: 5 January 2027 (weekday batch). Empty shows "shared on enquiry"." }
       - { name: brochure, label: "Brochure PDF", widget: file, required: false, media_folder: /brochures, public_folder: brochures,
           hint: "Upload a new PDF when the syllabus changes. The PDF does not update by itself." }
       - { name: roles, label: "Roles you can apply for", widget: list, field: { name: item, label: Role, widget: string } }
