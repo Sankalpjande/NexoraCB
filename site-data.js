@@ -2,8 +2,8 @@
    Do not edit it by hand: change details in the admin panel (/admin) instead. */
 window.SITE_DATA = {
   "settings": {
-    "whatsappNumber": "917745801358",
-    "email": "info@nexora.com",
+    "whatsappNumber": "918380831296",
+    "email": "info@nexoracbpune.com",
     "address": "JM Road, Pune",
     "hours": "",
     "mapEmbedUrl": "",
