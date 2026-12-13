@@ -45,7 +45,7 @@ window.SITE_DATA = {
     },
     {
       "title": "Built around real job roles",
-      "text": "Each course is planned around entry-level roles, such as Junior Data Analyst or SOC Analyst L1, and the tools those roles use.",
+      "text": "Each course is planned around entry-level roles, such as Data Analyst, SOC Analyst or Business Analyst, and the tools those roles use.",
       "short": "Planned around the roles you will apply for.",
       "icon": "target",
       "key": false
@@ -77,10 +77,10 @@ window.SITE_DATA = {
       "nextBatch": "",
       "brochure": "brochures/nexora-ba-brochure.pdf",
       "roles": [
-        "Business Analyst Trainee",
-        "Associate Business Analyst",
-        "Junior Business Analyst",
-        "Product Analyst Trainee",
+        "Business Analyst",
+        "IT Business Analyst",
+        "Agile Business Analyst",
+        "Product Analyst",
         "Requirements Analyst"
       ],
       "outcomes": [
@@ -114,11 +114,11 @@ window.SITE_DATA = {
       "nextBatch": "",
       "brochure": "brochures/nexora-da-brochure.pdf",
       "roles": [
-        "Data Analyst Trainee",
-        "Junior Data Analyst",
-        "MIS Executive",
+        "Data Analyst",
+        "Power BI Developer",
+        "MIS Analyst",
         "Reporting Analyst",
-        "Business Intelligence Trainee"
+        "Business Intelligence Analyst"
       ],
       "outcomes": [
         "Clean, analyse and present data in Excel, including pivot tables and dashboards",
@@ -146,17 +146,17 @@ window.SITE_DATA = {
       "name": "Cyber Security & SOC Analyst",
       "category": "tech",
       "tag": "Tech",
-      "summary": "Monitor alerts, investigate incidents and assess vulnerabilities the way an L1 SOC analyst does.",
+      "summary": "Monitor alerts, investigate incidents and assess vulnerabilities the way a SOC analyst does.",
       "duration": "4 months (17 weeks)",
       "level": "Entry level, for freshers",
       "nextBatch": "",
       "brochure": "brochures/nexora-soc-brochure.pdf",
       "roles": [
-        "SOC Analyst L1",
-        "Security Analyst Trainee",
-        "Incident Response Trainee",
-        "Vulnerability Assessment Trainee",
-        "IT Security Support Executive"
+        "SOC Analyst",
+        "Cyber Security Analyst",
+        "Incident Response Analyst",
+        "Vulnerability Assessment Analyst",
+        "Information Security Analyst"
       ],
       "outcomes": [
         "Explain how networks, operating systems and common attacks work",
@@ -196,10 +196,10 @@ window.SITE_DATA = {
       "nextBatch": "",
       "brochure": "brochures/nexora-py-brochure.pdf",
       "roles": [
-        "Python Developer Trainee",
-        "Junior Backend Developer",
-        "Software Engineer Trainee",
-        "Junior AI Application Developer"
+        "Python Developer",
+        "Backend Developer (Django)",
+        "Software Engineer",
+        "AI Application Developer"
       ],
       "outcomes": [
         "Write clean Python programs using functions, object-oriented programming and error handling",
@@ -236,9 +236,9 @@ window.SITE_DATA = {
       "nextBatch": "",
       "brochure": "brochures/nexora-hr-brochure.pdf",
       "roles": [
-        "Talent Acquisition / Recruitment Executive",
+        "Talent Acquisition Specialist",
         "IT Recruiter",
-        "HR Executive Trainee",
+        "HR Executive",
         "HR Operations Executive"
       ],
       "outcomes": [
@@ -379,7 +379,7 @@ window.SITE_DATA = {
         {
           "module": "Introduction to Business Analysis",
           "items": [
-            "Analyse a real job description for a BA trainee"
+            "Analyse a real job description for a Business Analyst role"
           ]
         },
         {
@@ -1109,7 +1109,7 @@ window.SITE_DATA = {
         ],
         "submit": "Deployed application, GitHub repository with documentation, and a demo presentation"
       },
-      "interviewIntro": "Prepares students to face interviews for Python developer and junior backend or AI application roles.",
+      "interviewIntro": "Prepares students to face interviews for Python developer, backend developer and AI application developer roles.",
       "interviewAreas": [
         "Core Python",
         "Object-oriented programming",

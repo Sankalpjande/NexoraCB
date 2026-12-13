@@ -10,11 +10,11 @@
   "nextBatch": "",
   "brochure": "brochures/nexora-da-brochure.pdf",
   "roles": [
-    "Data Analyst Trainee",
-    "Junior Data Analyst",
-    "MIS Executive",
+    "Data Analyst",
+    "Power BI Developer",
+    "MIS Analyst",
     "Reporting Analyst",
-    "Business Intelligence Trainee"
+    "Business Intelligence Analyst"
   ],
   "outcomes": [
     "Clean, analyse and present data in Excel, including pivot tables and dashboards",
