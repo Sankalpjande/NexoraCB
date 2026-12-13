@@ -546,6 +546,7 @@ ul.ticks li::before { content: ""; position: absolute; left: 2px; top: .62em; wi
 .ab-story__grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(32px, 6vw, 88px); align-items: center; }
 .ab-story__photo { position: relative; }
 .ab-story__photo::before { content: ""; position: absolute; inset: 18px -18px -18px 18px; border: 2px solid var(--gold); border-radius: 18px; }
+.ab-photo-ph img { width: 80%; height: auto; }
 .ab-photo-ph { position: relative; aspect-ratio: 4 / 5; border-radius: 18px; background: linear-gradient(135deg, var(--navy), #1d3a6b); display: grid; place-items: center; padding: 24px; text-align: center; }
 .ab-story__text h2 { margin-bottom: 22px; }
 .ab-story__text > p { color: var(--ink-soft); margin-bottom: 14px; font-size: 1.02rem; }

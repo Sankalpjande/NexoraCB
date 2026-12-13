@@ -4,8 +4,7 @@
    Contact details, enquiry form wording, courses and the "Why Nexora"
    points are edited in the admin panel (yoursite/admin). They are stored in
    the "content" folder and gathered into site-data.js, which loads before
-   this file. Anything left empty shows on the page as a highlighted
-   "[Add ...]" note.
+   this file. Anything left empty is hidden on the page.
    ========================================================================= */
 
 const DATA = window.SITE_DATA || {};
@@ -154,12 +153,11 @@ function applyConfig() {
     whatsappLink: wa ? "https://wa.me/" + wa + "?text=" + encodeURIComponent("Hi Nexora, I'd like to know more about your courses.") : "",
     emailLink: CONFIG.email ? "mailto:" + CONFIG.email + "?subject=" + encodeURIComponent("Course enquiry") : ""
   };
-  const missing = { address: "[Add address]", hours: "[Add visiting hours]", whatsappDisplay: "[Add WhatsApp number]", email: "[Add email address]" };
 
   $$("[data-config]").forEach((el) => {
     const key = el.dataset.config;
     if (values[key]) el.textContent = values[key];
-    else { el.textContent = missing[key] || "[Add details]"; el.classList.add("placeholder"); }
+    else (el.parentElement && el.parentElement.tagName === "LI" ? el.parentElement : el).hidden = true;
   });
 
   $$("[data-config-href]").forEach((el) => {
@@ -335,7 +333,7 @@ function renderCourseDetail() {
             <a href="${enquireHref}" class="btn btn--gold btn--block">Enquire about this course</a>
             <button type="button" class="btn btn--outline btn--block" data-brochure="${c.id}">Download brochure</button>
             <a data-config-href="whatsappLink" class="btn btn--outline btn--block">Ask on WhatsApp</a>
-            <p class="muted small">Next batch dates: ${c.nextBatch ? esc(c.nextBatch) : '<span class="ph">[Add batch dates]</span>'}</p>
+            <p class="muted small">Next batch dates: ${c.nextBatch ? esc(c.nextBatch) : 'shared on enquiry'}</p>
           </div>
         </aside>
       </div>
@@ -468,7 +466,7 @@ function setupForm(form, onSuccess) {
 
     if (onSuccess) return onSuccess(result, say);
     if (result === "sent") { form.reset(); say(FORM_TEXT.successMessage, "success"); }
-    else if (result === "not-connected") say("[Placeholder] The enquiry form is not connected yet. Please contact us on WhatsApp or email for now.", "error");
+    else if (result === "not-connected") say("We could not send your details just now. Please contact us on WhatsApp or email.", "error");
     else say(FORM_TEXT.errorMessage, "error");
   });
 
@@ -518,7 +516,7 @@ function setupBrochures() {
       $("[data-field=course]", form).value = current.name;
       say(result === "sent"
         ? FORM_TEXT.brochureSuccessMessage
-        : "Your brochure is downloading. [Placeholder: the form is not connected yet, so these details were not saved.]", "success");
+        : "Your brochure is downloading.", "success");
     });
     lastFocus = document.activeElement;
     modal.classList.add("is-open");

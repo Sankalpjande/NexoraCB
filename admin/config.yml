@@ -111,7 +111,7 @@ collections:
       - { name: summary, label: "Short summary", widget: text }
       - { name: duration, label: Duration, widget: string }
       - { name: level, label: Level, widget: string }
-      - { name: nextBatch, label: "Next batch dates", widget: string, required: false, hint: "Example: 5 January 2027 (weekday batch). Empty shows [Add batch dates]." }
+      - { name: nextBatch, label: "Next batch dates", widget: string, required: false, hint: "Example: 5 January 2027 (weekday batch). Empty shows "shared on enquiry"." }
       - { name: brochure, label: "Brochure PDF", widget: file, required: false, media_folder: /brochures, public_folder: brochures,
           hint: "Upload a new PDF when the syllabus changes. The PDF does not update by itself." }
       - { name: roles, label: "Roles you can apply for", widget: list, field: { name: item, label: Role, widget: string } }
