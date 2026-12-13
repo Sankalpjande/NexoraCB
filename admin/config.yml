@@ -17,7 +17,7 @@ publish_mode: editorial_workflow
 
 site_url: https://nexoracbpune.com
 logo:
-  src: /images/logo-full.png
+  src: /images/logo-light.png
 
 media_folder: images/uploads
 public_folder: images/uploads

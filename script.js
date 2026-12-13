@@ -96,8 +96,7 @@ function renderHeader() {
   el.innerHTML = `
     <div class="container nav__inner">
       <a href="index.html" class="brand" aria-label="Nexora Career Bridge home">
-        <img class="brand__mark" src="images/logo-mark.png" alt="" width="26" height="40">
-        <span class="brand__text">NE<b>X</b>ORA<small>Career Bridge Solutions</small></span>
+        <img class="brand__logo" src="images/logo-light.png" alt="Nexora Career Bridge" width="936" height="272">
       </a>
       <nav class="nav__links" aria-label="Main">
         ${NAV.map((n) => `<a href="${n.href}"${n.id === PAGE || (PAGE === "course" && n.id === "courses") ? ' aria-current="page"' : ""}>${n.label}</a>`).join("")}
@@ -114,7 +113,7 @@ function renderFooter() {
   el.innerHTML = `
     <div class="container footer__grid">
       <div class="footer__brand">
-        <img src="images/logo-full.png" alt="Nexora Career Bridge Solutions: IT Training, Skill Development, Placement" width="282" height="120">
+        <img src="images/logo-light.png" alt="Nexora Career Bridge" width="936" height="272">
       </div>
       <div>
         <h4>Courses</h4>
