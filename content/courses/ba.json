@@ -10,10 +10,10 @@
   "nextBatch": "",
   "brochure": "brochures/nexora-ba-brochure.pdf",
   "roles": [
-    "Business Analyst Trainee",
-    "Associate Business Analyst",
-    "Junior Business Analyst",
-    "Product Analyst Trainee",
+    "Business Analyst",
+    "IT Business Analyst",
+    "Agile Business Analyst",
+    "Product Analyst",
     "Requirements Analyst"
   ],
   "outcomes": [
@@ -152,7 +152,7 @@
     {
       "module": "Introduction to Business Analysis",
       "items": [
-        "Analyse a real job description for a BA trainee"
+        "Analyse a real job description for a Business Analyst role"
       ]
     },
     {
