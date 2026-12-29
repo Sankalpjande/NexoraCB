@@ -10,10 +10,10 @@
   "nextBatch": "",
   "brochure": "brochures/nexora-py-brochure.pdf",
   "roles": [
-    "Python Developer Trainee",
-    "Junior Backend Developer",
-    "Software Engineer Trainee",
-    "Junior AI Application Developer"
+    "Python Developer",
+    "Backend Developer (Django)",
+    "Software Engineer",
+    "AI Application Developer"
   ],
   "outcomes": [
     "Write clean Python programs using functions, object-oriented programming and error handling",
@@ -238,7 +238,7 @@
     ],
     "submit": "Deployed application, GitHub repository with documentation, and a demo presentation"
   },
-  "interviewIntro": "Prepares students to face interviews for Python developer and junior backend or AI application roles.",
+  "interviewIntro": "Prepares students to face interviews for Python developer, backend developer and AI application developer roles.",
   "interviewAreas": [
     "Core Python",
     "Object-oriented programming",

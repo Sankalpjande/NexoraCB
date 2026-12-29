@@ -4,17 +4,17 @@
   "name": "Cyber Security & SOC Analyst",
   "category": "tech",
   "tag": "Tech",
-  "summary": "Monitor alerts, investigate incidents and assess vulnerabilities the way an L1 SOC analyst does.",
+  "summary": "Monitor alerts, investigate incidents and assess vulnerabilities the way a SOC analyst does.",
   "duration": "4 months (17 weeks)",
   "level": "Entry level, for freshers",
   "nextBatch": "",
   "brochure": "brochures/nexora-soc-brochure.pdf",
   "roles": [
-    "SOC Analyst L1",
-    "Security Analyst Trainee",
-    "Incident Response Trainee",
-    "Vulnerability Assessment Trainee",
-    "IT Security Support Executive"
+    "SOC Analyst",
+    "Cyber Security Analyst",
+    "Incident Response Analyst",
+    "Vulnerability Assessment Analyst",
+    "Information Security Analyst"
   ],
   "outcomes": [
     "Explain how networks, operating systems and common attacks work",
